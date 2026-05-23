@@ -1,0 +1,40 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# DeepFace weights
+.deepface/
+
+# YOLO weights
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow cache
+.keras/
+
+# Model outputs
+runs/
+
+# Temporary files
+temp/
+
+#data_set_of_face
+face_dataset/
