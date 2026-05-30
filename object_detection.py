@@ -1,8 +1,8 @@
 from ultralytics import YOLO
 import cv2
 
-# model = YOLO("yolov8n.pt")  # lightweight model
-model = YOLO("yolov8s.pt")  # small (better accuracy)
+model = YOLO("yolov8n.pt")  # lightweight model
+# model = YOLO("yolov8s.pt")  # small (better accuracy)
 
 # model = YOLO("yolov8m.pt")  # medium (more accurate, slower)
 
